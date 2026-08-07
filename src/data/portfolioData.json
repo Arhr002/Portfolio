@@ -1,0 +1,248 @@
+{
+  "es": {
+    "header": {
+      "available": "Disponible para proyectos"
+    },
+    "nav": [
+      { "name": "Inicio", "href": "#home" },
+      { "name": "Proyectos", "href": "#projects" },
+      { "name": "Habilidades", "href": "#skills" },
+      { "name": "Contacto", "href": "#contact" }
+    ],
+    "hero": {
+      "title": "Albert Hernandez",
+      "subtitle": "Desarrollador Frontend",
+      "description": "Convierto ideas en experiencias digitales potentes. Apasionado por el diseño limpio, las interacciones fluidas y el código que funciona.",
+      "background_text": "PORTFOLIO",
+      "metric_experience": "AÑOS DE EXP.",
+      "metric_projects": "PROYECTOS COMP."
+    },
+    "about": {
+      "title": "Sobre Mí",
+      "description": "Soy un desarrollador front-end apasionado por crear experiencias web excepcionales. Mis experiencias incluyen el desarrollo de sitios web responsivos y optimizados, asegurando una alta calidad en cada proyecto. Siempre estoy aprendiendo y comprometido para desarrollar la web ¡Hablemos!"
+    },
+    "education": {
+      "title": "Educación",
+      "items": [
+        {
+          "degree": "Cursos por Lucas Dalto",
+          "institution": "Autodidacta",
+          "year": "2018 - 2025"
+        },
+        {
+          "degree": "Cursos por Tutoriales en Youtube",
+          "institution": "Autodidacta",
+          "year": "2024 - 2025"
+        }
+      ]
+    },
+    "work_process": {
+      "title": "Proceso de Trabajo",
+      "items": [
+        { "step": "01", "title": "Descubrir", "description": "Entender objetivos, audiencia y requerimientos del proyecto." },
+        { "step": "02", "title": "Diseñar", "description": "Planificar, wireframing y crear el concepto visual adecuado." },
+        { "step": "03", "title": "Desarrollar", "description": "Construir sitios rápidos, responsivos y de alto rendimiento." },
+        { "step": "04", "title": "Entregar", "description": "Testear, optimizar y lanzar con la máxima calidad." }
+      ]
+    },
+    "quote": {
+      "text": "El buen diseño no es solo cómo se ve, sino cómo funciona.",
+      "author": "Steve Jobs"
+    },
+    "skills": {
+      "title": "Habilidades",
+      "items": [
+        { "name": "HTML", "icon": "CodeXml" },
+        { "name": "CSS", "icon": "Palette" },
+        { "name": "JavaScript (ES6+)", "icon": "FileCode2" },
+        { "name": "React", "icon": "Atom" },
+        { "name": "Tailwind CSS", "icon": "Wind" },
+        { "name": "Python", "icon": "Braces" },
+        { "name": "Framer Motion", "icon": "Frame" },
+        { "name": "Git & GitHub", "icon": "GitBranch" },
+        { "name": "SQL", "icon": "Database" }
+      ]
+    },
+    "projects": {
+      "title": "Proyectos Seleccionados",
+      "description": "Una colección de proyectos donde he aplicado mi pasión por el diseño, la funcionalidad y el rendimiento para crear experiencias web memorables.",
+      "view_button_text": "Ver",
+      "items": [
+        {
+          "title": "Quartz Luxury Windows",
+          "category": "E-COMMERCE WEBSITE",
+          "description": "Experiencia web de estilo editorial y sofisticado, enfocada en la exhibición de sistemas de ventanería de alta gama.",
+          "image": "/Quartz Luxury Windows.webp",
+          "tags": ["Arquitectura de lujo", "Layout editorial", "Diseño de alto nivel"],
+          "liveUrl": "https://www.quartzluxurywindows.com/es/"
+        },
+        {
+          "title": "Quaker Windows & Doors",
+          "category": "FURNITURE WEBSITE",
+          "description": "Plataforma institucional y comercial enfocada en la fabricación de ventanas y puertas de alto rendimiento.",
+          "image": "/Quaker Windows & Doors.webp",
+          "tags": ["Sitio Corporativo", "Ingeniería y Producto", "Estructura B2B"],
+          "liveUrl": "https://www.quakerwindows.com/"
+        },
+        {
+          "title": "Quartz Luxury Windows — Cityline Series",
+          "category": "FASHION MAGAZINE",
+          "description": "Página de producto orientada a la presentación de la línea Cityline. Combina una estética minimalista y de lujo con despieces técnicos en 3D.",
+          "image": "/Quartz Luxury Windows — Cityline Series.webp",
+          "tags": ["Página de Producto", "Diseño Minimalista", "Presentación Técnica"],
+          "liveUrl": "https://www.quartzluxurywindows.com/es/quartz-ventanas-y-puertas-cityline/"
+        },
+        {
+          "title": "Quaker Commercial Windows & Doors",
+          "category": "URBANIC",
+          "description": "Plataforma especializada en soluciones arquitectónicas de ventanas y puertas para proyectos comerciales e industriales.",
+          "image": "/Quaker Commercial Windows & Doors.webp",
+          "tags": ["Arquitectura Comercial", "B2B / Proyectos", "Portafolio Institucional"],
+          "liveUrl": "https://www.quakercommercialwindows.com/"
+        }
+      ]
+    },
+    "contact": {
+      "left_section": {
+        "tagline": "Contacto",
+        "title": "Hablemos de tu próximo proyecto",
+        "description": "Comparte tus ideas, objetivos y los desafíos que enfrentas. Te responderé con un plan claro y los siguientes pasos."
+      },
+      "right_section": {
+        "title": "Inicia una Conversación",
+        "description": "La forma más rápida es enviarme un correo. LinkedIn también funciona bien para una introducción rápida.",
+        "primary_button": "Envíame un Email",
+        "secondary_button": "Conectar en LinkedIn",
+        "include_title": "Qué Incluir",
+        "include_items": [
+          "Contexto del proyecto/idea.",
+          "Problema principal: UX, rendimiento, funcionalidad, etc.",
+          "Resultado que quieres lograr."
+        ]
+      }
+    }
+  },
+  "en": {
+    "header": {
+      "available": "Available for projects"
+    },
+    "nav": [
+      { "name": "Home", "href": "#home" },
+      { "name": "Projects", "href": "#projects" },
+      { "name": "Skills", "href": "#skills" },
+      { "name": "Contact", "href": "#contact" }
+    ],
+    "hero": {
+      "title": "Albert Hernandez",
+      "subtitle": "Frontend Developer",
+      "description": "Turning ideas into powerful digital experiences. Passionate about clean design, smooth interactions, and code that works.",
+      "background_text": "PORTFOLIO",
+      "metric_experience": "YEARS OF EXP.",
+      "metric_projects": "PROJECTS COMP."
+    },
+    "about": {
+      "title": "About Me",
+      "description": "I am a passionate front-end developer focused on creating exceptional web experiences. My expertise includes developing responsive and optimized websites, ensuring high quality in every project. I am always learning and committed to advancing the web. Let's talk!"
+    },
+    "education": {
+      "title": "Education",
+      "items": [
+        {
+          "degree": "Courses by Lucas Dalto",
+          "institution": "Self-taught",
+          "year": "2018 - Present"
+        },
+        {
+          "degree": "Courses from YouTube Tutorials",
+          "institution": "Self-taught",
+          "year": "2024 - Present"
+        }
+      ]
+    },
+    "work_process": {
+      "title": "Work Process",
+      "items": [
+        { "step": "01", "title": "Discover", "description": "Understand project goals, audience, and requirements." },
+        { "step": "02", "title": "Design", "description": "Plan, wireframe, and create the right visual concept." },
+        { "step": "03", "title": "Develop", "description": "Build fast, responsive, and high-performance sites." },
+        { "step": "04", "title": "Deliver", "description": "Test, optimize, and launch with the highest quality." }
+      ]
+    },
+    "quote": {
+      "text": "Good design is not just what it looks like, but how it works.",
+      "author": "Steve Jobs"
+    },
+    "skills": {
+      "title": "Skills",
+      "items": [
+        { "name": "HTML", "icon": "CodeXml" },
+        { "name": "CSS", "icon": "Palette" },
+        { "name": "JavaScript (ES6+)", "icon": "FileCode2" },
+        { "name": "React", "icon": "Atom" },
+        { "name": "Tailwind CSS", "icon": "Wind" },
+        { "name": "Python", "icon": "Braces" },
+        { "name": "Framer Motion", "icon": "Frame" },
+        { "name": "Git & GitHub", "icon": "GitBranch" },
+        { "name": "SQL", "icon": "Database" }
+      ]
+    },
+    "projects": {
+      "title": "Selected Projects",
+      "description": "A collection of projects where I've applied my passion for design, functionality, and performance to create memorable web experiences.",
+      "view_button_text": "View",
+      "items": [
+        {
+          "title": "Quartz Luxury Windows",
+          "category": "E-COMMERCE WEBSITE",
+          "description": "A sophisticated, editorial-style web experience focused on showcasing high-end window systems.",
+          "image": "/Quartz Luxury Windows.webp",
+          "tags": ["Luxury Architecture", "Editorial Layout", "High-end Design"],
+          "liveUrl": "https://www.quartzluxurywindows.com/es/"
+        },
+        {
+          "title": "Quaker Windows & Doors",
+          "category": "FURNITURE WEBSITE",
+          "description": "An institutional and commercial platform focused on the manufacturing of high-performance windows and doors.",
+          "image": "/Quaker Windows & Doors.webp",
+          "tags": ["Corporate Site", "Engineering & Product", "B2B Structure"],
+          "liveUrl": "https://www.quakerwindows.com/"
+        },
+        {
+          "title": "Quartz Luxury Windows — Cityline Series",
+          "category": "FASHION MAGAZINE",
+          "description": "A product page focused on presenting the Cityline series, combining a minimalist and luxury aesthetic with 3D technical breakdowns.",
+          "image": "/Quartz Luxury Windows — Cityline Series.webp",
+          "tags": ["Product Page", "Minimalist Design", "Technical Presentation"],
+          "liveUrl": "https://www.quartzluxurywindows.com/es/quartz-ventanas-y-puertas-cityline/"
+        },
+        {
+          "title": "Quaker Commercial Windows & Doors",
+          "category": "URBANIC",
+          "description": "A specialized platform for architectural window and door solutions for commercial and industrial projects.",
+          "image": "/Quaker Commercial Windows & Doors.webp",
+          "tags": ["Commercial Architecture", "B2B / Projects", "Institutional Portfolio"],
+          "liveUrl": "https://www.quakercommercialwindows.com/"
+        }
+      ]
+    },
+    "contact": {
+      "left_section": {
+        "tagline": "Contact",
+        "title": "Let's talk about your next project",
+        "description": "Share your ideas, goals, and the challenges you're facing. I'll get back to you with a clear plan and the next steps."
+      },
+      "right_section": {
+        "title": "Start a Conversation",
+        "description": "The fastest way is to send me an email. LinkedIn also works well for a quick introduction.",
+        "primary_button": "Send me an Email",
+        "secondary_button": "Connect on LinkedIn",
+        "include_title": "What to Include",
+        "include_items": [
+          "Context of the project/idea.",
+          "Main problem: UX, performance, functionality, etc.",
+          "The result you want to achieve."
+        ]
+      }
+    }
+  }
+}
